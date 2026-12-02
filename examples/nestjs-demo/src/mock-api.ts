@@ -20,7 +20,7 @@ export function startMockApi(port: number) {
       });
     }
     const url = new URL(request.url ?? "/", `http://${request.headers.host}`);
-    const path = url.pathname.replace("/api/v1/external/", "");
+    const path = url.pathname.replace("/api/external/v1/", "");
     if (request.method === "GET" && path === "endpoints") {
       return send(response, 200, [
         {

@@ -227,7 +227,8 @@ function externalApiBase(baseUrl: string): URL {
   if (url.protocol !== "http:" && url.protocol !== "https:") {
     throw new TypeError("baseUrl must use http or https");
   }
-  const suffix = "/api/v1/external";
+  const suffix = "/api/external/v1";
+  url.pathname = url.pathname.replace(/\/api\/v1\/external\/?$/, suffix);
   if (!url.pathname.replace(/\/+$/, "").endsWith(suffix)) {
     url.pathname = `${url.pathname.replace(/\/+$/, "")}${suffix}`;
   }

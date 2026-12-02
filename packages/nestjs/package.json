@@ -1,6 +1,6 @@
 {
   "name": "@simply-connect/nestjs",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Official NestJS module and opt-in developer panel for Simply Connect",
   "keywords": [
     "simply-connect",
@@ -42,7 +42,7 @@
     "typecheck": "tsc -p tsconfig.json --noEmit"
   },
   "dependencies": {
-    "@simply-connect/node": "0.1.0"
+    "@simply-connect/node": "0.2.0"
   },
   "peerDependencies": {
     "@nestjs/common": ">=10 <13",
