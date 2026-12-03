@@ -30,7 +30,7 @@ describe("SimplyConnectClient", () => {
     await expect(client.listSmsEndpoints()).resolves.toHaveLength(1);
     const [url, init] = fetch.mock.calls[0]!;
     expect(String(url)).toBe(
-      "https://api.simply-connect.ovh/api/v1/external/endpoints",
+      "https://api.simply-connect.ovh/api/external/v1/endpoints",
     );
     expect(new Headers(init?.headers).get("X-API-Key")).toBe("secret");
     expect(String(url)).not.toContain("secret");
@@ -106,7 +106,7 @@ describe("SimplyConnectClient", () => {
     });
 
     expect(String(fetch.mock.calls[0]![0])).toBe(
-      "https://api.simply-connect.ovh/api/v1/external/messages?query=%2B48+500&direction=INBOUND&page=0&size=25",
+      "https://api.simply-connect.ovh/api/external/v1/messages?query=%2B48+500&direction=INBOUND&page=0&size=25",
     );
   });
 

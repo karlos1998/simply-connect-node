@@ -10,14 +10,14 @@ const document = JSON.parse(
 );
 
 const requirements = [
-  ["paths", "/api/v1/external/messages", "post", "responses", "202"],
-  ["paths", "/api/v1/external/messages", "get", "responses", "200"],
-  ["paths", "/api/v1/external/messages/{messageId}", "get"],
-  ["paths", "/api/v1/external/endpoints", "get"],
-  ["paths", "/api/v1/external/call-queue", "get", "responses", "200"],
-  ["paths", "/api/v1/external/call-queue", "post", "responses", "202"],
-  ["paths", "/api/v1/external/call-queue/endpoints", "get"],
-  ["paths", "/api/v1/external/call-queue/flows", "get"],
+  ["paths", "/api/external/v1/messages", "post", "responses", "202"],
+  ["paths", "/api/external/v1/messages", "get", "responses", "200"],
+  ["paths", "/api/external/v1/messages/{messageId}", "get"],
+  ["paths", "/api/external/v1/endpoints", "get"],
+  ["paths", "/api/external/v1/call-queue", "get", "responses", "200"],
+  ["paths", "/api/external/v1/call-queue", "post", "responses", "202"],
+  ["paths", "/api/external/v1/call-queue/endpoints", "get"],
+  ["paths", "/api/external/v1/call-queue/flows", "get"],
   ["components", "schemas", "ExternalSmsRequest"],
   ["components", "schemas", "SmsSendResult"],
   ["components", "schemas", "ExternalMessagePage"],
@@ -39,7 +39,7 @@ const missing = requirements.filter((segments) => {
 });
 
 const parameters =
-  document.paths?.["/api/v1/external/messages"]?.post?.parameters ?? [];
+  document.paths?.["/api/external/v1/messages"]?.post?.parameters ?? [];
 if (
   !parameters.some(
     (parameter) =>
@@ -48,7 +48,7 @@ if (
 ) {
   missing.push([
     "paths",
-    "/api/v1/external/messages",
+    "/api/external/v1/messages",
     "post",
     "parameters",
     "Idempotency-Key",

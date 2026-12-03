@@ -15,15 +15,15 @@ The first public release can be installed from its immutable GitHub assets:
 
 ```bash
 npm install \
-  https://github.com/karlos1998/simply-connect-node/releases/download/v0.1.0/simply-connect-node-0.1.0.tgz
+  https://github.com/karlos1998/simply-connect-node/releases/download/v0.2.0/simply-connect-node-0.2.0.tgz
 ```
 
 For NestJS install both packages together:
 
 ```bash
 npm install \
-  https://github.com/karlos1998/simply-connect-node/releases/download/v0.1.0/simply-connect-node-0.1.0.tgz \
-  https://github.com/karlos1998/simply-connect-node/releases/download/v0.1.0/simply-connect-nestjs-0.1.0.tgz
+  https://github.com/karlos1998/simply-connect-node/releases/download/v0.2.0/simply-connect-node-0.2.0.tgz \
+  https://github.com/karlos1998/simply-connect-node/releases/download/v0.2.0/simply-connect-nestjs-0.2.0.tgz
 ```
 
 The canonical npm names are set in package metadata. A future registry release will use the same
